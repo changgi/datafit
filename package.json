@@ -1,0 +1,16 @@
+{
+  "name": "datafit",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Datafit — 공공데이터 개방 대장의 형식·인코딩·결측·키 고유·메타데이터·갱신·이용허락·개인정보를 여덟 신호로 판정하는 정적 도구 (KO/EN, 전송 0)",
+  "license": "MIT",
+  "scripts": {
+    "test": "vitest run --pool=forks",
+    "e2e": "python3 scripts/e2e_check.py",
+    "check": "python3 harness/check.py"
+  },
+  "devDependencies": {
+    "vitest": "^2.1.9"
+  }
+}
